@@ -4,7 +4,7 @@
 
 Database background, analytical projects and information reporting.
 
-[LinkedIn](https://www.linkedin.com/in/ezequiel-gonzalez-data/) · [Email](mailto:arielezequiel.work@gmail.com) · [Portfolio](https://github.com/NOSLEEPBEAST)
+[LinkedIn](https://www.linkedin.com/in/ezequiel-gonzalez-data/)
 
 ---
 
