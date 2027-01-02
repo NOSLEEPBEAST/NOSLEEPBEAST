@@ -37,5 +37,3 @@ Santander Open Academy — Excel & Power BI certifications.
 **Languages:** Spanish (Native) · English (B1)
 
 ---
-
-<sub>PERSONAL ARCHIVE · ARGENTINA · 2026</sub>
